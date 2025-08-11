@@ -1,0 +1,118 @@
+19:35:21 **** Rebuild of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+Info: Nothing to build for Personal Info
+19:36:31 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+19:38:05 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+19:38:47 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+19:39:45 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(73): error C2110: '+': cannot add two pointers
+19:40:19 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(73): error C2110: '+': cannot add two pointers
+19:41:03 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(73): error C2110: '+': cannot add two pointers
+19:41:20 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(73): error C2110: '+': cannot add two pointers
+19:42:12 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(73): error C2110: '+': cannot add two pointers
+19:42:38 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+19:46:04 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(78): error C2110: '+': cannot add two pointers
+19:46:31 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(78): error C2110: '+': cannot add two pointers
+19:48:17 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(78): error C2110: '+': cannot add two pointers
+19:48:24 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(78): error C2110: '+': cannot add two pointers
+20:20:27 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+..\src\Personal Info.cpp(78): error C2110: '+': cannot add two pointers
+20:24:20 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+Info: Nothing to build for Personal Info
+20:35:44 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+20:38:50 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+20:47:19 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+20:48:29 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+LINK : fatal error LNK1168: cannot open Personal Info.exe for writing
+20:48:46 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+LINK : fatal error LNK1168: cannot open Personal Info.exe for writing
+20:49:56 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+Info: Nothing to build for Personal Info
+20:50:56 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 

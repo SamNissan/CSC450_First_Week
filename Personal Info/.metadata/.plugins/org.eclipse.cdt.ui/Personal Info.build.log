@@ -1,0 +1,8 @@
+20:50:56 **** Incremental Build of configuration Debug for project Personal Info ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo "/Fosrc\\Personal Info.obj" "..\\src\\Personal Info.cpp" 
+Personal Info.cpp
+link /debug /nologo "/OUT:Personal Info.exe" "src\\Personal Info.obj" 
+
+20:50:58 Build Finished. 0 errors, 0 warnings. (took 1s.617ms)
+
